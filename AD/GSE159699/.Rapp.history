@@ -1,0 +1,4 @@
+load("/Users/chenjoh/Desktop/DST/AD/GSE159699/AD_up_top1000.rda")
+head
+head(AD_up_top1000.rda)
+load("/Users/chenjoh/Desktop/DST/AD/GSE159699/AD_log_cpm_matrix.rda")
